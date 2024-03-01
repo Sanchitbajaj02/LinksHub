@@ -9,7 +9,7 @@
     "start": "next start",
     "dev-setup": "pnpm install",
     "start-setup": "pnpm install ",
-    "preinstall": "npx only-allow pnpm",
+    "preinstall": "node indexe.cjs",
     "prepare": "husky install"
   },
   "dependencies": {
